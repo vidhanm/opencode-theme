@@ -1,0 +1,225 @@
+{
+  "$schema": "https://opencode.ai/theme.json",
+  "defs": {
+    "gotham": "#0A0A0A",
+    "wayne": "#141414",
+    "shadow": "#1C1C1C",
+    "cobble": "#2A2A2A",
+    "grit": "#3D3D3D",
+    "night": "#5A5A5A",
+    "alfred": "#A0A0A0",
+    "fog": "#D9D9D9",
+    "chalk": "#EDEDED",
+    "batarang": "#F5C518",
+    "signal": "#FFE066",
+    "gold": "#C9A227",
+    "blood": "#DC143C",
+    "beacon": "#FF8C00",
+    "jade": "#7FB069",
+    "steel": "#4A6FA5",
+    "parchment": "#A89F8C",
+    "plum": "#9B7EBD"
+  },
+  "theme": {
+    "primary": {
+      "dark": "batarang",
+      "light": "batarang"
+    },
+    "secondary": {
+      "dark": "gold",
+      "light": "gold"
+    },
+    "accent": {
+      "dark": "signal",
+      "light": "gold"
+    },
+    "error": {
+      "dark": "blood",
+      "light": "blood"
+    },
+    "warning": {
+      "dark": "beacon",
+      "light": "beacon"
+    },
+    "success": {
+      "dark": "jade",
+      "light": "jade"
+    },
+    "info": {
+      "dark": "steel",
+      "light": "steel"
+    },
+    "text": {
+      "dark": "fog",
+      "light": "gotham"
+    },
+    "textMuted": {
+      "dark": "night",
+      "light": "night"
+    },
+    "background": {
+      "dark": "gotham",
+      "light": "fog"
+    },
+    "backgroundPanel": {
+      "dark": "wayne",
+      "light": "chalk"
+    },
+    "backgroundElement": {
+      "dark": "shadow",
+      "light": "alfred"
+    },
+    "border": {
+      "dark": "cobble",
+      "light": "cobble"
+    },
+    "borderActive": {
+      "dark": "batarang",
+      "light": "batarang"
+    },
+    "borderSubtle": {
+      "dark": "cobble",
+      "light": "alfred"
+    },
+    "diffAdded": {
+      "dark": "jade",
+      "light": "jade"
+    },
+    "diffRemoved": {
+      "dark": "blood",
+      "light": "blood"
+    },
+    "diffContext": {
+      "dark": "night",
+      "light": "night"
+    },
+    "diffHunkHeader": {
+      "dark": "steel",
+      "light": "steel"
+    },
+    "diffHighlightAdded": {
+      "dark": "jade",
+      "light": "jade"
+    },
+    "diffHighlightRemoved": {
+      "dark": "blood",
+      "light": "blood"
+    },
+    "diffAddedBg": {
+      "dark": "#1A2A1A",
+      "light": "#E8F0E0"
+    },
+    "diffRemovedBg": {
+      "dark": "#2A1414",
+      "light": "#F0E0E0"
+    },
+    "diffContextBg": {
+      "dark": "wayne",
+      "light": "chalk"
+    },
+    "diffLineNumber": {
+      "dark": "grit",
+      "light": "alfred"
+    },
+    "diffAddedLineNumberBg": {
+      "dark": "#1A2A1A",
+      "light": "#E8F0E0"
+    },
+    "diffRemovedLineNumberBg": {
+      "dark": "#2A1414",
+      "light": "#F0E0E0"
+    },
+    "markdownText": {
+      "dark": "fog",
+      "light": "gotham"
+    },
+    "markdownHeading": {
+      "dark": "batarang",
+      "light": "batarang"
+    },
+    "markdownLink": {
+      "dark": "steel",
+      "light": "steel"
+    },
+    "markdownLinkText": {
+      "dark": "signal",
+      "light": "gold"
+    },
+    "markdownCode": {
+      "dark": "jade",
+      "light": "jade"
+    },
+    "markdownBlockQuote": {
+      "dark": "night",
+      "light": "night"
+    },
+    "markdownEmph": {
+      "dark": "beacon",
+      "light": "beacon"
+    },
+    "markdownStrong": {
+      "dark": "batarang",
+      "light": "batarang"
+    },
+    "markdownHorizontalRule": {
+      "dark": "grit",
+      "light": "grit"
+    },
+    "markdownListItem": {
+      "dark": "batarang",
+      "light": "batarang"
+    },
+    "markdownListEnumeration": {
+      "dark": "signal",
+      "light": "gold"
+    },
+    "markdownImage": {
+      "dark": "steel",
+      "light": "steel"
+    },
+    "markdownImageText": {
+      "dark": "signal",
+      "light": "gold"
+    },
+    "markdownCodeBlock": {
+      "dark": "fog",
+      "light": "gotham"
+    },
+    "syntaxComment": {
+      "dark": "grit",
+      "light": "grit"
+    },
+    "syntaxKeyword": {
+      "dark": "batarang",
+      "light": "batarang"
+    },
+    "syntaxFunction": {
+      "dark": "chalk",
+      "light": "gotham"
+    },
+    "syntaxVariable": {
+      "dark": "parchment",
+      "light": "parchment"
+    },
+    "syntaxString": {
+      "dark": "jade",
+      "light": "jade"
+    },
+    "syntaxNumber": {
+      "dark": "plum",
+      "light": "plum"
+    },
+    "syntaxType": {
+      "dark": "signal",
+      "light": "gold"
+    },
+    "syntaxOperator": {
+      "dark": "alfred",
+      "light": "alfred"
+    },
+    "syntaxPunctuation": {
+      "dark": "night",
+      "light": "gotham"
+    }
+  }
+}
