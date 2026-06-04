@@ -1,8 +1,8 @@
 # Batman — OpenCode Theme
 
-Dark Knight noir. Pure black, charcoal panels, bat-yellow accent.
+Dark Knight noir. Pure black, charcoal panels, bat-yellow accent. Ships with a **Gotham world layer** that re-skins the sidebar, prompt placeholder, session ID, and sound pack.
 
-## Install
+## Install (colors only)
 
 **User-wide:**
 
@@ -17,6 +17,16 @@ cp batman.json ~/.config/opencode/themes/batman.json
 mkdir -p .opencode/themes
 cp batman.json .opencode/themes/batman.json
 ```
+
+## Install (with the Gotham world plugin)
+
+For the full experience (case-file sidebar, themed prompt placeholder, sound pack, `/intro` and `/memento` commands), install the plugin:
+
+```
+/plugin install file:///absolute/path/to/TUI%20theme/batman-world
+```
+
+See [`../batman-world/README.md`](../batman-world/README.md) for details.
 
 ## Activate
 

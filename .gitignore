@@ -11,3 +11,8 @@ build/
 
 # Local source clones (for analysis)
 opencode-source/
+
+# Plugin dependencies
+batman-world/node_modules/
+batman-world/bun.lock
+batman-world/bun.lockb

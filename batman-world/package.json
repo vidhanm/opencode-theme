@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "batman-world",
+  "version": "0.1.0",
+  "description": "Gotham world layer for OpenCode TUI. Companion to the batman theme.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "sounds": "bun run scripts/gen-sounds.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "exports": {
+    "./tui": "./index.tsx"
+  },
+  "oc-themes": [
+    "../opencode/batman.json"
+  ],
+  "engines": {
+    "opencode": ">=1.0.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "latest"
+  },
+  "dependencies": {
+    "@opencode-ai/plugin": "^1.15.13",
+    "@opentui/core": "^0.3.2",
+    "@opentui/keymap": "^0.3.2",
+    "@opentui/solid": "^0.3.2",
+    "solid-js": "^1.8.0"
+  }
+}

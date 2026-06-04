@@ -1,5 +1,85 @@
 {
   "$schema": "https://opencode.ai/theme.json",
+  "_world": {
+    "$comment": "World layer. v0.1 of the schema. Plugins like batman-world read this block and light up mascot/ambient/sound/easter-eggs. Pure JSON; no executable code. Add keys freely — unknown keys are ignored by the runtime.",
+    "id": "gotham",
+    "name": "Gotham",
+    "tagline": "The night is dark, and full of bugs.",
+    "author": "vidhanm",
+    "version": "0.1.0",
+    "vocabulary": {
+      "label.theme": "Gotham",
+      "label.model": "Batcomputer",
+      "label.session": "Case",
+      "label.cost": "Ledger",
+      "tool.build": "Strike",
+      "tool.plan": "Investigate",
+      "tool.test": "Grapple",
+      "tool.search": "Recon",
+      "tool.commit": "Seal the case",
+      "status.thinking": "Engaging the night…",
+      "status.idle": "The city watches.",
+      "status.error": "Hostile contact.",
+      "status.success": "Case cracked.",
+      "status.tool": "Deploying gadget…",
+      "session.prefix": "CASE-",
+      "session.tagline": "Closed {n} cases, {tokens} leaks plugged.",
+      "prompt.placeholder": "What's the case, citizen?",
+      "prompt.empty": "The night is quiet. Too quiet.",
+      "error.toolFailed": "Gadget jammed.",
+      "error.network": "Comms down.",
+      "error.rateLimit": "Even Batman waits."
+    },
+    "sound": {
+      "packId": "batman",
+      "packName": "Dark Knight",
+      "files": {
+        "done": "sounds/thwip.wav",
+        "error": "sounds/thunder.wav",
+        "default": "sounds/grapple.wav",
+        "permission": "sounds/grapple.wav",
+        "question": "sounds/grapple.wav",
+        "subagent_done": "sounds/thwip.wav"
+      }
+    },
+    "intro": "Gotham. The night begins. State the case.",
+    "outro": "Until the next case.",
+    "mascot": {
+      "frames": {
+        "idle": [
+          "  ╱──────╲  ",
+          " │  ◉  ◉  │ ",
+          "  ╲──────╱  ",
+          "    ╲  ╱    "
+        ],
+        "thinking": [
+          "  ╱──────╲  ",
+          " │  ◌  ◌  │ ",
+          "  ╲──────╱  ",
+          "    ╱  ╲    "
+        ],
+        "success": [
+          "  ╱──────╲  ",
+          " │  ★  ★  │ ",
+          "  ╲──────╱  ",
+          "    ╲╱╲╱   "
+        ],
+        "error": [
+          "  ╱──────╲  ",
+          " │  ✕  ✕  │ ",
+          "  ╲──────╱  ",
+          "    ╱╲╱╲   "
+        ]
+      }
+    },
+    "easterEggs": [
+      { "match": "joker", "effect": "glitch-frame" },
+      { "match": "alfred", "effect": "alfred-appears" },
+      { "match": "batarang", "effect": "cursor-trail" },
+      { "match": "rachel", "effect": "soft-pause" },
+      { "match": "robin", "effect": "yellow-prompt" }
+    ]
+  },
   "defs": {
     "gotham": "#0A0A0A",
     "wayne": "#141414",
